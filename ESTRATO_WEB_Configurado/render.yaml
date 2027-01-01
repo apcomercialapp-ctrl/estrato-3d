@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: estrato-3d
+    runtime: static
+    buildCommand: echo ESTRATO
+    staticPublishPath: ./public
